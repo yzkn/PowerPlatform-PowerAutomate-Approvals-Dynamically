@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{2c391568-1afc-5a4c-84b6-ccc6e987965d}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{0d2e47a2-981f-5113-a8fe-4e6c1f06604f}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{00315b22-e048-5a8d-bdb0-71fd427df785}" name="General"><labels><label description="フローが記録します" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{d8b534e1-2861-5bf3-b764-ff3e79f99fdc}"><labels><label description="申請" languagecode="1041" /></labels><control id="ya_request" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_request" disabled="true" /></cell></row>
+<row><cell id="{cbe3e25b-06ec-55d4-9713-5a1e9c6ad7ed}"><labels><label description="段階" languagecode="1041" /></labels><control id="ya_stage" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_stage" disabled="true" /></cell></row>
+<row><cell id="{14ba2d83-1b27-5bd9-ad66-7d96e60b83d4}"><labels><label description="承認者" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" disabled="true" /></cell></row>
+<row><cell id="{730b6202-e23a-50e4-90d7-7f5dae903a39}"><labels><label description="承認の種類" languagecode="1041" /></labels><control id="ya_type" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_type" disabled="true" /></cell></row>
+<row><cell id="{a5adfd70-eadd-5618-8fba-d14ecaa8db01}"><labels><label description="結果" languagecode="1041" /></labels><control id="ya_result" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_result" disabled="true" /></cell></row>
+<row><cell id="{60a409a8-323b-523a-8ec5-03160c0bb219}"><labels><label description="コメント" languagecode="1041" /></labels><control id="ya_comment" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_comment" disabled="true" /></cell></row>
+<row><cell id="{dc370259-c006-53cc-9f32-16f5b21382f5}"><labels><label description="回答日時" languagecode="1041" /></labels><control id="ya_respondedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_respondedon" disabled="true" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
